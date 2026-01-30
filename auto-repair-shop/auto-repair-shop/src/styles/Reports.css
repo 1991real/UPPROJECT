@@ -1,0 +1,59 @@
+.reports-container {
+  max-width: 800px;
+}
+
+.reports-container h1 {
+  font-size: 2rem;
+  margin-bottom: 30px;
+  color: #1e293b;
+}
+
+.report-card {
+  background: white;
+  padding: 32px;
+  border-radius: 12px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.report-card h2 {
+  font-size: 1.5rem;
+  margin-bottom: 16px;
+  color: #1e293b;
+}
+
+.report-card p {
+  color: #64748b;
+  margin-bottom: 16px;
+  line-height: 1.6;
+}
+
+.report-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+}
+
+.report-card ul li {
+  padding: 8px 0;
+  padding-left: 24px;
+  position: relative;
+  color: #475569;
+}
+
+.report-card ul li:before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: #10b981;
+  font-weight: bold;
+}
+
+.report-card .btn {
+  margin-top: 20px;
+  font-size: 1rem;
+  padding: 12px 24px;
+}
+
+.report-card .error {
+  margin-top: 16px;
+}
